@@ -1,0 +1,23 @@
+{
+  "name": "near-wallet-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for NEAR Wallet Operations - enables Claude to interact with NEAR Protocol wallets",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": ["mcp", "near", "wallet", "claude", "blockchain"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "near-api-js": "^5.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
